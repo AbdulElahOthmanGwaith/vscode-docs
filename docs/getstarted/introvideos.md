@@ -8,14 +8,14 @@ MetaSocialImage: ../introvideos/images/opengraph/introvideos-social.png
 
 Start your journey using Visual Studio Code with this set of introductory videos! These videos are designed to give you an overview of VS Code's various features and quickly get you familiar with them.
 
-If you prefer going through a step-by-step guide to discover the key features, check out the [VS Code tutorial](/docs/getstarted/getting-started.md).
+If you prefer going through a step-by-step guide to discover the key features, check out the [VS Code tutorial](getting-started.md).
 
 >**Linux users**: Make sure you have the correct multimedia codecs installed for your Linux distribution. For example, on Ubuntu, you may need to install `ubuntu-restricted-extras` to get the necessary codecs to play the videos.
 
 <ul class="video-list">
 	<li class="video">
-            <a href="/docs/introvideos/basics">
-			<img src="/assets/docs/getstarted/introvideos/getting-started.png" alt aria-hidden="true" class="thumb"/>
+            <a href="../introvideos/basics.md">
+			<img src="images/introvideos/getting-started.png" alt aria-hidden="true" class="thumb"/>
 			<div class="info">
                 <h2 class="title faux-h3">Getting Started</h2>
 				<p class="description">Set up and learn the basics of Visual Studio Code.</p>
@@ -24,8 +24,8 @@ If you prefer going through a step-by-step guide to discover the key features, c
 		</a>
 	</li>
 	<li class="video">
-		<a href="/docs/introvideos/codeediting">
-			<img src="/assets/docs/getstarted/introvideos/code-editing.png" alt aria-hidden="true" class="thumb"/>
+		<a href="../introvideos/codeediting.md">
+			<img src="images/introvideos/code-editing.png" alt aria-hidden="true" class="thumb"/>
 			<div class="info">
 				<h2 class="title faux-h3">Code Editing</h2>
 				<p class="description">Learn how to edit and run code in VS Code.</p>
@@ -34,8 +34,8 @@ If you prefer going through a step-by-step guide to discover the key features, c
 		</a>
 	</li>
 	<li class="video">
-		<a href="/docs/introvideos/productivity">
-			<img src="/assets/docs/getstarted/introvideos/productivity-tips.png" alt aria-hidden="true" class="thumb"/>
+		<a href="../introvideos/productivity.md">
+			<img src="images/introvideos/productivity-tips.png" alt aria-hidden="true" class="thumb"/>
 			<div class="info">
 				<h2 class="title faux-h3">Productivity Tips</h2>
 				<p class="description">Become a VS Code power user with these productivity tips.</p>
@@ -44,8 +44,8 @@ If you prefer going through a step-by-step guide to discover the key features, c
 		</a>
     </li>
 	<li class="video">
-		<a href="/docs/introvideos/configure">
-			<img src="/assets/docs/getstarted/introvideos/personalize-themes.png" alt aria-hidden="true" class="thumb"/>
+		<a href="../introvideos/configure.md">
+			<img src="images/introvideos/personalize-themes.png" alt aria-hidden="true" class="thumb"/>
 			<div class="info">
 				<h2 class="title faux-h3">Personalize</h2>
 				<p class="description">Personalize VS Code to make it yours with themes.</p>
@@ -54,8 +54,8 @@ If you prefer going through a step-by-step guide to discover the key features, c
 		</a>
 	</li>
 	<li class="video">
-		<a href="/docs/introvideos/extend">
-			<img src="/assets/docs/getstarted/introvideos/extensions.png" alt aria-hidden="true" class="thumb"/>
+		<a href="../introvideos/extend.md">
+			<img src="images/introvideos/extensions.png" alt aria-hidden="true" class="thumb"/>
 			<div class="info">
 				<h2 class="title faux-h3">Extensions</h2>
 				<p class="description">Add features, themes, and more to VS Code with extensions!</p>
@@ -64,8 +64,8 @@ If you prefer going through a step-by-step guide to discover the key features, c
 		</a>
 	</li>
 	<li class="video">
-		<a href="/docs/introvideos/debugging">
-			<img src="/assets/docs/getstarted/introvideos/debugging.png" alt aria-hidden="true" class="thumb"/>
+		<a href="../introvideos/debugging.md">
+			<img src="images/introvideos/debugging.png" alt aria-hidden="true" class="thumb"/>
 			<div class="info">
 				<h2 class="title faux-h3">Debugging</h2>
 				<p class="description">Get started with debugging in VS Code.</p>
@@ -74,8 +74,8 @@ If you prefer going through a step-by-step guide to discover the key features, c
 		</a>
 	</li>
 	<li class="video">
-		<a href="/docs/introvideos/versioncontrol">
-			<img src="/assets/docs/getstarted/introvideos/version-control.png" alt aria-hidden="true" class="thumb"/>
+		<a href="../introvideos/versioncontrol.md">
+			<img src="images/introvideos/version-control.png" alt aria-hidden="true" class="thumb"/>
 			<div class="info">
 				<h2 class="title faux-h3">Version Control</h2>
 				<p class="description">Learn how to use Git version control in VS Code.</p>
